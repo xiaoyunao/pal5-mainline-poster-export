@@ -1,0 +1,31 @@
+{
+  "input": "/Users/island/Desktop/Pal5/final_g25_preproc.fits",
+  "iso": "/Users/island/Desktop/Pal5/pal5.dat",
+  "output_members": "/Users/island/Desktop/Pal5/step2_outputs/pal5_step2_strict_members.fits",
+  "alignment": {
+    "dmu": -0.10999999999999999,
+    "dc0": 0.009999999999999981,
+    "dc1": 0.020000000000000004,
+    "score": 943.662982896068,
+    "dm_cluster_best": 16.725,
+    "dm_trailing_best": 16.698639180087966,
+    "dm_leading_best": 16.283768004764145
+  },
+  "cutflow": {
+    "input": 13520015,
+    "finite_grz": 13520015,
+    "strict_mag": 3916769,
+    "z_locus": 2525070,
+    "iso": 444232,
+    "strict_selected": 444232
+  },
+  "strict_config": {
+    "STRICT_GMIN": 20.0,
+    "STRICT_GMAX": 23.0,
+    "ZLOCUS_TOL": 0.1,
+    "CMD_W0": 0.06,
+    "CMD_W_SLOPE": 0.018,
+    "CMD_W_MIN": 0.05,
+    "CMD_W_MAX": 0.14
+  }
+}

@@ -1,0 +1,9 @@
+reference,year,q,q_err_lo,q_err_hi,m20_nfw_1e11,m20_nfw_err_lo,m20_nfw_err_hi,highlight,notes
+This work,2026.0,0.9336066697454276,0.0123512156469633,0.0135528478797154,1.078205161186088,0.14092627123124177,0.15307111624619255,1,Fill from the final morphology-only fit and convert to the common NFW M(<20 kpc) definition.
+Kupper et al. 2015,,0.95,0.12,0.16,2.1,0.4,0.4,0,Verify the paper's quoted quantity and convert to the common mass definition before plotting.
+Bovy et al. 2016 (Pal 5),,0.94,0.05,0.05,1.1,0.1,0.1,0,Verify the paper's quoted quantity and convert to the common mass definition before plotting.
+Posti & Helmi 2019,,1.3,0.25,0.25,1.37,0.17,0.18,0,Verify the paper's quoted quantity and convert to the common mass definition before plotting.
+Malhan & Ibata 2019,,0.82,0.13,0.25,2.5,0.2,0.2,0,Verify the paper's quoted quantity and convert to the common mass definition before plotting.
+Palau & Miralda-Escude 2023 (Pal 5),,1.01,0.09,0.09,,,,0,Verify the paper's quoted quantity and convert to the common mass definition before plotting.
+Huang et al. 2024,,0.9,0.06,0.06,,,,0,Verify the paper's quoted quantity and convert to the common mass definition before plotting.
+Nibauer et al. 2025,,0.81,0.03,0.06,1.4,0.1,0.1,0,Verify the paper's quoted quantity and convert to the common mass definition before plotting.

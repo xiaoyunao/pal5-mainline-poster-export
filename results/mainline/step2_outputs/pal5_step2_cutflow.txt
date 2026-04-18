@@ -1,0 +1,11 @@
+Pal 5 step 2 member-selection cut-flow
+INPUT_FITS = /Users/island/Desktop/Pal5/final_g25_preproc.fits
+ISO_FILE   = /Users/island/Desktop/Pal5/pal5.dat
+OUTPUT_FITS = /Users/island/Desktop/Pal5/step2_outputs/pal5_step2_strict_members.fits
+
+input                   :     13520015   (100.0000%)
+finite_grz              :     13520015   (100.0000%)
+strict_mag              :      3916769   ( 28.9702%)
+z_locus                 :      2525070   ( 18.6765%)
+iso                     :       444232   (  3.2857%)
+strict_selected         :       444232   (  3.2857%)
